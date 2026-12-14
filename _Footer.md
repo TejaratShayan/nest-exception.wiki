@@ -1,0 +1,1 @@
+[npm](https://www.npmjs.com/package/@nest-infra/exception) · [Source](https://github.com/TejaratShayan/nest-exception) · [Issues](https://github.com/TejaratShayan/nest-exception/issues) · MIT · v0.1.2
